@@ -56,6 +56,7 @@ The password is evaluated using five criteria:
 - [Team Member 1]
 - [Team Member 2]
 - [Team Member 3]
+- [Team Member 4] 
 
 ## 📚 Academic Project
 
